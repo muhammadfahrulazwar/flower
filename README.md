@@ -1,5 +1,7 @@
 # Stargazer Lily 3D — Cinema Edition
 
+**[🌸 Buka live demo di GitHub Pages](https://muhammadfahrulazwar.github.io/flower/)**
+
 Buket lili 3D interaktif yang mekar langsung di browser. Putar kamera untuk melihat serat kelopak, butiran embun, dan serbuk sari dari dekat, lalu ganti palet atau atur gerakan anginnya.
 
 ![Buket Stargazer dengan kelopak merah muda dan butiran embun](media/stargazer.webp)
